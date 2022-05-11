@@ -7,7 +7,20 @@ As seen in the picture above it is a combination of electrical, mechanical machi
 # Let's take a look at the components required
 |Sl. No.| Name of the component|
 |--|--|
-|--|--|
-|--|--|
-|--|--|
-|--|--|
+|1|Bluetooth modules|
+|2|Jumper wires|
+|3|Double-sided tape|
+|4|Breadboard|
+|5|7-12 volt DC battery|
+|6|L298N motor driver|
+|7|NRF Adapter|
+|8|Arduino nano|
+|9|NRF24L01+|
+|10|Screws and connectors|
+|11|4 suitable motors|
+|12|4 wheels|
+|13|Car chassis|
+
+# References
+https://www.youtube.com/watch?v=fec-XFwayz8&t=314s
+
