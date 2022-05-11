@@ -1,0 +1,1 @@
+Hey Amogh here, welcome to my engineering exploration wiki page. Over the course of this semester, I along with my very helpful teammates, will be building a gesture controlled bot, more about the project will be mentioned in the upcoming days. 
